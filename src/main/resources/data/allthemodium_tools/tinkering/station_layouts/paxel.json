@@ -1,0 +1,36 @@
+{
+  "icon": {
+    "item": "allthemodium_tools:paxel"
+  },
+  "input_slots": [
+    {
+      "filter": {
+        "item": "allthemodium_tools:paxel_head"
+      },
+      "icon": "allthemodium_tools:paxel_head",
+      "translation_key": "item.allthemodium_tools.paxel_head",
+      "x": 53,
+      "y": 22
+    },
+    {
+      "filter": {
+        "item": "tconstruct:tool_handle"
+      },
+      "icon": "tconstruct:tool_handle",
+      "translation_key": "item.tconstruct.tool_handle",
+      "x": 15,
+      "y": 60
+    },
+    {
+      "filter": {
+        "item": "tconstruct:tool_binding"
+      },
+      "icon": "tconstruct:tool_binding",
+      "translation_key": "item.tconstruct.tool_binding",
+      "x": 33,
+      "y": 42
+    }
+  ],
+  "sortIndex": 12,
+  "translation_key": "item.allthemodium_tools.paxel"
+}

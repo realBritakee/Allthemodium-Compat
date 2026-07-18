@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "allthemodium:vibranium_ingot"
+  },
+  "base": {
+    "item": "allthemodium_tools:allthemodium_paxel"
+  },
+  "result": {
+    "count": 1,
+    "id": "allthemodium_tools:vibranium_paxel"
+  },
+  "template": {
+    "item": "allthemodium:vibranium_upgrade_smithing_template"
+  }
+}

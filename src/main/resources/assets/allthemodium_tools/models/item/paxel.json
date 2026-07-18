@@ -1,0 +1,22 @@
+{
+  "loader": "tconstruct:tool",
+  "parent": "tconstruct:item/base/axe",
+  "textures": {
+    "head":    "allthemodium_tools:item/tool/paxel/head",
+    "handle":  "allthemodium_tools:item/tool/paxel/handle",
+    "binding": "allthemodium_tools:item/tool/paxel/binding"
+  },
+  "modifier_maps": ["tconstruct:pickaxe"],
+  "modifier_roots": [ "allthemodium_tools:item/tool/paxel/modifiers/" ],
+  "parts": [
+    { "name": "handle",  "index": 1 },
+    { "name": "head",    "index": 0 },
+    { "name": "binding", "index": 2 }
+  ],
+  "overrides": [
+    {
+      "predicate": { "tconstruct:broken": 1 },
+      "model": "allthemodium_tools:item/paxel_broken"
+    }
+  ]
+}

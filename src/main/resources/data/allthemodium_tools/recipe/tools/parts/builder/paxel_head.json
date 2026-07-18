@@ -1,0 +1,16 @@
+{
+  "type": "tconstruct:part_builder",
+  "cost": 3,
+  "pattern": "allthemodium_tools:paxel_head",
+  "pattern_item": [
+    {
+      "tag": "tconstruct:patterns/default"
+    },
+    {
+      "item": "allthemodium_tools:paxel_head_gold_cast"
+    }
+  ],
+  "result": {
+    "item": "allthemodium_tools:paxel_head"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "allthemodium_tools:item/cast/paxel_head_gold_cast"
+  }
+}

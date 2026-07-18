@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+[[mods]]
+modId="allthemodium_tools"
+version="1.0.0"
+displayName="Allthemodium: Tools"
+description="Compatibility mod adding Allthemodium, Vibranium, and Unobtainium variants of Minecraft tools."
+authors="Antigravity"
+
+[[dependencies.allthemodium_tools]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"

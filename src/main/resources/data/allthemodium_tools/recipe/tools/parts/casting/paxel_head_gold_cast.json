@@ -1,0 +1,8 @@
+{
+  "type": "tconstruct:table_casting_material",
+  "cast": {
+    "tag": "tconstruct:casts/multi_use/paxel_head"
+  },
+  "item_cost": 3,
+  "result": "allthemodium_tools:paxel_head"
+}
